@@ -21,13 +21,13 @@ default = ["desktop"]
 desktop = ["cranpose/desktop"]
 
 [dependencies]
-cranpose-plugin-ui = { git = "https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template", rev = "1c2fc276c0155bbf836a590cd10e68e742c0b996" }
-cranpose-plugin-authoring-ui = { git = "https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template", rev = "1c2fc276c0155bbf836a590cd10e68e742c0b996" }
-cranpose-plugin-ux = { git = "https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template", rev = "1c2fc276c0155bbf836a590cd10e68e742c0b996" }
-cranpose-plugin-toolchain = { git = "https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template", rev = "1c2fc276c0155bbf836a590cd10e68e742c0b996" }
+cranpose-plugin-ui = { git = "https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template", rev = "d9bd2751af7731529d87377d117e9c2e9c18f1c5" }
+cranpose-plugin-authoring-ui = { git = "https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template", rev = "d9bd2751af7731529d87377d117e9c2e9c18f1c5" }
+cranpose-plugin-ux = { git = "https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template", rev = "d9bd2751af7731529d87377d117e9c2e9c18f1c5" }
+cranpose-plugin-toolchain = { git = "https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template", rev = "d9bd2751af7731529d87377d117e9c2e9c18f1c5" }
 cranpose = { version = "0.32.0", features = ["embed"] }
 cranpose-core = { version = "0.32.0" }
-cranpose-dev-runner = { version = "0.1.0", path = "../dev-runner" }
+cranpose-dev-runner = { git = "https://github.com/samoylenkodmitry/cranpose-build", rev = "ae4ae43dd0a78f8f3874f4adb7acfce8b4ff6042", version = "0.1.0" }
 cranpose-stability = { git = "https://github.com/samoylenkodmitry/cranpose-stability", rev = "efa5734ff70812372691ebae52c21eb0978ec754" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"

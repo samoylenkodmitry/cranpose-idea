@@ -102,7 +102,7 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y mesa-vulkan-drivers libxkbcommon-dev libwayland-dev
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
-      - run: cargo build --locked -p cranpose-dev-runner
+      - run: cargo build --locked -p cranpose-idea-dev-smoke --bin cranpose-dev-runner
       # Generated sources must stay outside rust-cache's pruned target directory.
       - name: Binary application
         run: cargo run --locked -p xtask -- hot-smoke --runner target/debug/cranpose-dev-runner --fixture counter --reuse-fixture --cache "${{ runner.temp }}/cranpose-hot-cache" --log counter-hot-reload.log --measure-rounds 2 --live-values-rounds 4 --structural-state --background-noise-ms 1000 --idle-seconds 20 --idle-settle-seconds 5 --profile-startup --build-diagnostics --report counter-hot-reload.json
@@ -127,7 +127,7 @@ jobs:
       - name: Native Rust modifiers, composables and callback edits
         env:
           CRANPOSE_NATIVE_SMOKE_CACHE: ${{ runner.temp }}/cranpose-hot-cache
-        run: cargo test --locked -p cranpose-dev-runner --test native_rust -- --ignored --nocapture
+        run: cargo test --locked -p cranpose-idea-dev-smoke --test native_rust -- --ignored --nocapture
       - uses: actions/upload-artifact@v7
         if: always()
         with:
