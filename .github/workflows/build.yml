@@ -32,6 +32,9 @@ jobs:
       - uses: Swatinem/rust-cache@v2
         with:
           key: ${{ matrix.target }}
+      # A release build for Vulkan optimizes its shaders with spirv-opt.
+      - if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y spirv-tools
       - run: cargo build --release --locked --no-default-features -p cranpose-intellij-ui -p cranpose-ide-host --target ${{ matrix.target }}
       - if: matrix.platform == 'windows-x86_64'
         run: cargo build --locked -p xtask
