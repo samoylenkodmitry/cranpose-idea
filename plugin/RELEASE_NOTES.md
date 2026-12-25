@@ -1,4 +1,12 @@
-# Cranpose 0.16.9
+# Cranpose 0.17.0
+
+New projects start on Cranpose 0.33.1, from Showcase 0.1.36. The plugin's own
+panels, the fixtures of its hot-reload tests and its sample run on Cranpose
+0.33.1.
+
+Hot reload runs on the dev runner of cranpose-build 0.5.0.
+
+## Cranpose 0.16.9
 
 Studio builds on notify 8.2.2, toml_edit 0.25.19 and zip 4.6.1. It uses the
 template 0.10.6 SDK, which builds on rand 0.10, sha2 0.11, syn 3 and zip 9.
