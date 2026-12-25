@@ -21,13 +21,13 @@ default = ["desktop"]
 desktop = ["cranpose/desktop"]
 
 [dependencies]
-cranpose-plugin-ui = { git = "https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template", rev = "a9228496da5f6d8527e4153d3f86045d59e1c758" }
-cranpose-plugin-authoring-ui = { git = "https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template", rev = "a9228496da5f6d8527e4153d3f86045d59e1c758" }
-cranpose-plugin-ux = { git = "https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template", rev = "a9228496da5f6d8527e4153d3f86045d59e1c758" }
-cranpose-plugin-toolchain = { git = "https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template", rev = "a9228496da5f6d8527e4153d3f86045d59e1c758" }
-cranpose = { version = "0.32.0", features = ["embed"] }
-cranpose-core = { version = "0.32.0" }
-cranpose-dev-runner = { git = "https://github.com/samoylenkodmitry/cranpose-build", rev = "30b629ad2e6b856469d2a7be9f95a6852ffeeade", version = "0.1.0" }
+cranpose-plugin-ui = { git = "https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template", rev = "e6dd2a7254fb0be14c4e1c8e5f884cbe342be0d7" }
+cranpose-plugin-authoring-ui = { git = "https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template", rev = "e6dd2a7254fb0be14c4e1c8e5f884cbe342be0d7" }
+cranpose-plugin-ux = { git = "https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template", rev = "e6dd2a7254fb0be14c4e1c8e5f884cbe342be0d7" }
+cranpose-plugin-toolchain = { git = "https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template", rev = "e6dd2a7254fb0be14c4e1c8e5f884cbe342be0d7" }
+cranpose = { version = "0.33.1", features = ["embed"] }
+cranpose-core = { version = "0.33.1" }
+cranpose-dev-runner = { git = "https://github.com/samoylenkodmitry/cranpose-build", rev = "4f879adcb07bd0f931f9c3cd78639041b41b2293", version = "0.1.0" }
 cranpose-stability = { git = "https://github.com/samoylenkodmitry/cranpose-stability", rev = "efa5734ff70812372691ebae52c21eb0978ec754" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
