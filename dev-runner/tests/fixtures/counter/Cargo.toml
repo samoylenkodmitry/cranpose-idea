@@ -7,4 +7,4 @@ publish = false
 [workspace]
 
 [dependencies]
-cranpose = { version = "0.34.0", features = ["preview"] }
+cranpose = { version = "0.35.0", features = ["preview"] }
