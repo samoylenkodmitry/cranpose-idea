@@ -1,4 +1,14 @@
-# Cranpose 0.18.0
+# Cranpose 0.19.0
+
+New projects start on Cranpose 0.35.0, from Showcase 0.1.38. The plugin's own
+panels, the fixtures of its hot-reload tests and its sample run on Cranpose
+0.35.0.
+
+On Linux the plugin and a new project build without zbus and 25 crates around it.
+
+Hot reload runs on the dev runner of cranpose-build 0.7.0.
+
+## Cranpose 0.18.0
 
 New projects start on Cranpose 0.34.0, from Showcase 0.1.37. The plugin's own
 panels, the fixtures of its hot-reload tests and its sample run on Cranpose
