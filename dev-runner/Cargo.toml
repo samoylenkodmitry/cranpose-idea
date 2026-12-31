@@ -15,10 +15,10 @@ path = "src/main.rs"
 
 [dependencies]
 anyhow = "1"
-cranpose-dev-runner = { git = "https://github.com/samoylenkodmitry/cranpose-build", rev = "618702b76ff4d16d4a2bd46b66c59107a236debb", version = "0.1.0" }
+cranpose-dev-runner = { git = "https://github.com/samoylenkodmitry/cranpose-build", rev = "62cacd8d834e62421be0f02e77d8d96a7e9977f4", version = "0.1.0" }
 serde_json = "1"
 
 [dev-dependencies]
-cranpose-plugin-cache = { git = "https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template", rev = "0321906c59ac0354aa67874fe7468e248489a0bb" }
-cranpose-plugin-host = { git = "https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template", rev = "0321906c59ac0354aa67874fe7468e248489a0bb", default-features = false }
-cranpose-plugin-process = { git = "https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template", rev = "0321906c59ac0354aa67874fe7468e248489a0bb" }
+cranpose-plugin-cache = { git = "https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template", rev = "4e4cc8fa6e07290e8b8a6cd94c90b821be824f00" }
+cranpose-plugin-host = { git = "https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template", rev = "4e4cc8fa6e07290e8b8a6cd94c90b821be824f00", default-features = false }
+cranpose-plugin-process = { git = "https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template", rev = "4e4cc8fa6e07290e8b8a6cd94c90b821be824f00" }

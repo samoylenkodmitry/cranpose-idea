@@ -21,7 +21,7 @@ beside Rust source. The Studio controls, inspector and tool window are written i
 
 Choose **File → New Project → Cranpose** to start from
 [Cranpose Showcase](https://github.com/samoylenkodmitry/cranpose-showcase). The native
-Cranpose wizard uses a pinned starter with Cranpose 0.35.0. Choose an empty
+Cranpose wizard uses a pinned starter with Cranpose 0.36.0. Choose an empty
 location; the starter is bundled and project creation works offline without Git.
 Studio saves the desktop run configuration, opens source beside the preview,
 and starts the first build automatically. Rust and downloaded Cargo dependencies
