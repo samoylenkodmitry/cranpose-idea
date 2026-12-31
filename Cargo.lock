@@ -807,14 +807,14 @@ dependencies = [
 [[package]]
 name = "cranpose-build"
 version = "0.7.4"
-source = "git+https://github.com/samoylenkodmitry/cranpose-build?rev=62cacd8d834e62421be0f02e77d8d96a7e9977f4#62cacd8d834e62421be0f02e77d8d96a7e9977f4"
+source = "git+https://github.com/samoylenkodmitry/cranpose-build?rev=cbf1ead486f6b3c570d0b1e7e3e0f6ee57aa4227#cbf1ead486f6b3c570d0b1e7e3e0f6ee57aa4227"
 dependencies = [
  "anyhow",
  "cargo_metadata",
  "clap",
  "cranpose-first-screen-code",
- "cranpose-plugin-process 0.13.0",
- "cranpose-plugin-toolchain 0.13.0",
+ "cranpose-plugin-process",
+ "cranpose-plugin-toolchain",
  "ctrlc",
  "object",
  "plist",
@@ -862,12 +862,12 @@ dependencies = [
 [[package]]
 name = "cranpose-dev-runner"
 version = "0.1.0"
-source = "git+https://github.com/samoylenkodmitry/cranpose-build?rev=62cacd8d834e62421be0f02e77d8d96a7e9977f4#62cacd8d834e62421be0f02e77d8d96a7e9977f4"
+source = "git+https://github.com/samoylenkodmitry/cranpose-build?rev=cbf1ead486f6b3c570d0b1e7e3e0f6ee57aa4227#cbf1ead486f6b3c570d0b1e7e3e0f6ee57aa4227"
 dependencies = [
  "anyhow",
- "cranpose-plugin-authoring 0.13.0",
- "cranpose-plugin-cache 0.13.0",
- "cranpose-plugin-process 0.13.0",
+ "cranpose-plugin-authoring",
+ "cranpose-plugin-cache",
+ "cranpose-plugin-process",
  "cranpose-plugin-watch",
  "ctrlc",
  "notify",
@@ -939,9 +939,9 @@ version = "0.1.0"
 dependencies = [
  "anyhow",
  "cranpose-dev-runner",
- "cranpose-plugin-cache 0.14.0",
+ "cranpose-plugin-cache",
  "cranpose-plugin-host",
- "cranpose-plugin-process 0.14.0",
+ "cranpose-plugin-process",
  "serde_json",
 ]
 
@@ -953,7 +953,7 @@ dependencies = [
  "cranpose-core",
  "cranpose-dev-runner",
  "cranpose-plugin-authoring-ui",
- "cranpose-plugin-toolchain 0.14.0",
+ "cranpose-plugin-toolchain",
  "cranpose-plugin-ui",
  "cranpose-plugin-ux",
  "cranpose-stability",
@@ -1035,22 +1035,6 @@ dependencies = [
 
 [[package]]
 name = "cranpose-plugin-authoring"
-version = "0.13.0"
-source = "git+https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template?rev=0321906c59ac0354aa67874fe7468e248489a0bb#0321906c59ac0354aa67874fe7468e248489a0bb"
-dependencies = [
- "anyhow",
- "hex",
- "proc-macro2",
- "quote",
- "rand",
- "serde",
- "serde_json",
- "sha2",
- "syn 3.0.9",
-]
-
-[[package]]
-name = "cranpose-plugin-authoring"
 version = "0.14.0"
 source = "git+https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template?rev=4e4cc8fa6e07290e8b8a6cd94c90b821be824f00#4e4cc8fa6e07290e8b8a6cd94c90b821be824f00"
 dependencies = [
@@ -1073,21 +1057,10 @@ dependencies = [
  "cranpose",
  "cranpose-animation",
  "cranpose-core",
- "cranpose-plugin-authoring 0.14.0",
+ "cranpose-plugin-authoring",
  "cranpose-plugin-ux",
  "cranpose-ui-graphics",
  "serde_json",
-]
-
-[[package]]
-name = "cranpose-plugin-cache"
-version = "0.13.0"
-source = "git+https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template?rev=0321906c59ac0354aa67874fe7468e248489a0bb#0321906c59ac0354aa67874fe7468e248489a0bb"
-dependencies = [
- "anyhow",
- "hex",
- "sha2",
- "tempfile",
 ]
 
 [[package]]
@@ -1146,11 +1119,11 @@ version = "0.14.0"
 source = "git+https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template?rev=4e4cc8fa6e07290e8b8a6cd94c90b821be824f00#4e4cc8fa6e07290e8b8a6cd94c90b821be824f00"
 dependencies = [
  "anyhow",
- "cranpose-plugin-authoring 0.14.0",
+ "cranpose-plugin-authoring",
  "cranpose-plugin-decorations",
  "cranpose-plugin-gpu",
- "cranpose-plugin-process 0.14.0",
- "cranpose-plugin-toolchain 0.14.0",
+ "cranpose-plugin-process",
+ "cranpose-plugin-toolchain",
  "hex",
  "jni 0.21.1",
  "rand",
@@ -1165,17 +1138,6 @@ dependencies = [
 
 [[package]]
 name = "cranpose-plugin-process"
-version = "0.13.0"
-source = "git+https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template?rev=0321906c59ac0354aa67874fe7468e248489a0bb#0321906c59ac0354aa67874fe7468e248489a0bb"
-dependencies = [
- "anyhow",
- "libproc",
- "nix 0.30.1",
- "windows-sys 0.61.2",
-]
-
-[[package]]
-name = "cranpose-plugin-process"
 version = "0.14.0"
 source = "git+https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template?rev=4e4cc8fa6e07290e8b8a6cd94c90b821be824f00#4e4cc8fa6e07290e8b8a6cd94c90b821be824f00"
 dependencies = [
@@ -1187,18 +1149,10 @@ dependencies = [
 
 [[package]]
 name = "cranpose-plugin-toolchain"
-version = "0.13.0"
-source = "git+https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template?rev=0321906c59ac0354aa67874fe7468e248489a0bb#0321906c59ac0354aa67874fe7468e248489a0bb"
-dependencies = [
- "cranpose-plugin-process 0.13.0",
-]
-
-[[package]]
-name = "cranpose-plugin-toolchain"
 version = "0.14.0"
 source = "git+https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template?rev=4e4cc8fa6e07290e8b8a6cd94c90b821be824f00#4e4cc8fa6e07290e8b8a6cd94c90b821be824f00"
 dependencies = [
- "cranpose-plugin-process 0.14.0",
+ "cranpose-plugin-process",
 ]
 
 [[package]]
@@ -1209,8 +1163,8 @@ dependencies = [
  "anyhow",
  "clap",
  "cranpose-jvm-bridge",
- "cranpose-plugin-authoring 0.14.0",
- "cranpose-plugin-cache 0.14.0",
+ "cranpose-plugin-authoring",
+ "cranpose-plugin-cache",
  "cranpose-plugin-host",
  "hex",
  "png",
@@ -1247,8 +1201,8 @@ dependencies = [
 
 [[package]]
 name = "cranpose-plugin-watch"
-version = "0.13.0"
-source = "git+https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template?rev=0321906c59ac0354aa67874fe7468e248489a0bb#0321906c59ac0354aa67874fe7468e248489a0bb"
+version = "0.14.0"
+source = "git+https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template?rev=4e4cc8fa6e07290e8b8a6cd94c90b821be824f00#4e4cc8fa6e07290e8b8a6cd94c90b821be824f00"
 
 [[package]]
 name = "cranpose-render-common"
